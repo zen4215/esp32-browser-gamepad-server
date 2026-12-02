@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/platformio/platformio-core/develop/platformio/assets/schema/library.json",
+  "name": "esp32-browser-gamepad-server",
+  "version": "0.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zen4215/esp32-browser-gamepad-server"
+  },
+  "description": "",
+  "keywords": [],
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
