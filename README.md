@@ -39,6 +39,10 @@ UIが接続されているかを返します。
 
 最新の入力を返します。
 
+### APでの利用
+
+APで利用する際、LittleFSに格納したhtmlを配信します。`projectroot/data/`に[こちら](https://github.com/zen4215/esp32-browser-gamepad-ui)からビルドした`ui.html`を配置して`Upload Filesystem Image`を実行してください。
+
 ## Acknowledgement
 
 This software uses OSS. I gratefully acknowledge the contributions of their respective authors and communities.
