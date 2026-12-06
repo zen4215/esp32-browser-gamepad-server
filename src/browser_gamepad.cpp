@@ -2,6 +2,7 @@
 
 #include <AsyncWebSocket.h>
 #include <ESPmDNS.h>
+#include <LittleFS.h>
 #include <WiFi.h>
 
 namespace {
@@ -34,6 +35,12 @@ bool browser_gamepad::begin(Config conf) {
     if (!WiFi.softAP(conf.wifi_ssid, conf.wifi_pass)) {
       return false;
     }
+
+    if (!LittleFS.begin(false)) {
+      return false;
+    }
+
+    server.serveStatic("/ui", LittleFS, "/").setDefaultFile("ui.html");
     break;
 
   case WiFiMode::Station:
